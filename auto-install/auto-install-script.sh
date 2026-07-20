@@ -23,4 +23,8 @@ unzip -o ~/JetBrainsMono.zip -d "$FONT_DIR"
 rm ~/JetBrainsMono.zip
 fc-cache -fv
 
+echo "🔗 Applying dotfiles..."
+cd "$(dirname "$0")"
+stow bash fastfetch kitty niri noctalia
+
 echo "✅ All applications and fonts installed successfully!"
