@@ -1,0 +1,8 @@
+[shell]
+scale = 1.0
+font = "Sans 11"
+
+[bar]
+position = "top"
+height = 32
+

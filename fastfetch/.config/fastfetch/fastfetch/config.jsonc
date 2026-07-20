@@ -1,0 +1,53 @@
+{
+  "$schema": "https://github.com",
+  "display": {
+    "separator": " ➜  ",
+    "color": {
+      "title": "#51a2da",
+      "keys": "#51a2da",
+      "output": "white",
+      "separator": "bright_blue"
+    }
+  },
+  "modules": [
+    "title",
+    "separator",
+    { "type": "os", "key": "󱁢 OS" },
+    { "type": "host", "key": "󰒋 Host" },
+    { "type": "kernel", "key": "󰌽 Kernel" },
+    { "type": "uptime", "key": "󰅐 Uptime" },
+    { "type": "packages", "key": "󰏖 Packages" },
+    { "type": "shell", "key": " Shell" },
+    { "type": "display", "key": "󰍹 Display" },
+    { "type": "de", "key": "󰧨 DE" },
+    { "type": "wm", "key": " WM" },
+    { "type": "wmtheme", "key": "󰉼 WM Theme" },
+    { "type": "theme", "key": "󰉼 Theme" },
+    { "type": "icons", "key": "󰀻 Icons" },
+    { "type": "font", "key": "󰛖 Font" },
+    { "type": "cursor", "key": "󰆿 Cursor" },
+    { "type": "terminal", "key": "󰆍 Terminal" },
+    { "type": "terminalfont", "key": "󰛖 Term Font" },
+    { "type": "cpu", "key": " CPU" },
+    { "type": "gpu", "key": "󰢮 GPU" },
+    { "type": "memory", "key": "󰍛 Memory" },
+    { "type": "swap", "key": "󰓡 Swap" },
+    { "type": "disk", "key": "󰋊 Disk" },
+    { "type": "localip", "key": "󰩟 Local IP" },
+    { "type": "battery", "key": "󰁹 Battery" },
+    { "type": "poweradapter", "key": "󱐋 Power" },
+    { "type": "locale", "key": "󰗊 Locale" },
+    "break",
+    "colors"
+  ],
+  "logo": {
+    "source": "/home/pepzi_fedora/Pictures/500px-Fedora_icon_(2021).svg.png",
+    "type": "kitty",
+    "width": 28,
+    "height": 12,
+    "padding": {
+        "top": 1,
+        "left": 2
+    }
+  }
+}
