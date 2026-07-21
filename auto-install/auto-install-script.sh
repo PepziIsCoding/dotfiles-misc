@@ -25,6 +25,6 @@ fc-cache -fv
 
 echo "🔗 Applying dotfiles..."
 cd "$(dirname "$0")"
-stow bash fastfetch kitty niri noctalia
+stow bash fastfetch kitty niri noctalia fish
 
 echo "✅ All applications and fonts installed successfully!"

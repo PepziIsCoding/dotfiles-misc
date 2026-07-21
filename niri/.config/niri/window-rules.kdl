@@ -17,7 +17,7 @@ window-rule {
 }
 
 window-rule {
-    opacity 0.85
+    opacity 1.0
     background-effect {
       blur true
       xray false
