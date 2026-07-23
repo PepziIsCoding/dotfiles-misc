@@ -9,6 +9,8 @@ if status is-interactive
 end
 
 # Aliases
+alias r="sudo dnf remove"
+alias i="sudo dnf install"
 alias update='sudo dnf update'
 alias ff='fastfetch'
 alias f='yazi'
