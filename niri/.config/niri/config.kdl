@@ -19,3 +19,5 @@ include "window-rules.kdl"
 // Binds
 include "binds.kdl"
 
+
+include "noctalia.kdl"
