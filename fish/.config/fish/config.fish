@@ -1,8 +1,7 @@
 # ~/.config/fish/config.fish
 set -U fish_greeting ""
-# Initialize Starship prompt
-starship init fish | source
 
+starship init fish | source
 # Run Fastfetch on interactive shells
 if status is-interactive
     fastfetch

@@ -1,5 +1,4 @@
 # .bashrc
-eval "$(starship init bash)"
 # Run Fastfetch on interactive shells
 if [[ $- == *i* ]]; then
     fastfetch
