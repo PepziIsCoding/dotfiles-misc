@@ -98,6 +98,7 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1" ]
 
 [shell]
 app_icon_color = "primary"
+font_family = "JetBrainsMono Nerd Font"
 password_style = "random"
 screen_time_enabled = true
 settings_show_advanced = true
