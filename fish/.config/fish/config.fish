@@ -11,6 +11,7 @@ end
 alias r="sudo dnf remove"
 alias i="sudo dnf install"
 alias update='sudo dnf update'
+alias upgrader='sudo dnf upgrade --refresh'
 alias ff='fastfetch'
 alias f='yazi'
 
