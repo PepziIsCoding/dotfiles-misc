@@ -1,8 +1,9 @@
 // Add lines like this to spawn processes at startup.
 // Note that running niri as a session supports xdg-desktop-autostart,
 
-spawn-at-startup "dbus-update-activation environment" "--systemd" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP>"
 spawn-at-startup "env" "GDK_BACKEND=wayland" "CLUTTER_BACKEND=wayland" "noctalia"
+spawn-at-startup "dbus-update-activation environment" "--systemd" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP"
+
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"
 
